@@ -1,0 +1,8 @@
+{
+  "host": "0.0.0.0",
+  "port": 5000,
+  "log_recv_callback": 1,
+ "callback_urls": [
+    "http://127.0.0.1:8890/wx/callback"
+  ]
+}
