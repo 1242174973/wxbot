@@ -11,3 +11,5 @@ uvicorn>=0.24.0
 
 # 类型提示（Python 3.8+推荐）
 typing-extensions>=4.8.0
+
+pywencai>=2.6.3
